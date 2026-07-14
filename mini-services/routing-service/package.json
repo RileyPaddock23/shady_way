@@ -1,0 +1,11 @@
+{
+  "name": "shadewalk-routing-service",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot index.ts"
+  },
+  "dependencies": {
+    "suncalc": "^2.0.1"
+  }
+}
